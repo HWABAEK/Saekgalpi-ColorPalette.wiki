@@ -1,36 +1,3 @@
-Skip to content
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@Trisha-Park 
-codestates
-/
-Saekgalpi-ColorPalette
-Private
-generated from codestates/project-test
-5
-2
-11
-Code
-Issues
-1
-Pull requests
-Actions
-Projects
-2
-Wiki
-Security
-Insights
-Settings
-Editing WireFrame
-WireFrame
-    
-Edit mode: 
-Markdown
 >메인
 
 <img src="https://user-images.githubusercontent.com/60816296/86425432-22e11180-bd20-11ea-8638-9e46891cb062.png" width="700px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
@@ -70,18 +37,3 @@ Markdown
 >회원 가입 페이지
 
 <img src="https://user-images.githubusercontent.com/59815596/86075511-1dd35680-bac3-11ea-9271-1c1f227bea2a.png" width="700px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
-
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2020 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
