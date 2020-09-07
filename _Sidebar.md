@@ -1,7 +1,6 @@
 - [[ Home ]]
 - [[ WireFrame ]]
 - [[ API DOCS ]]
-- [[ Design ]]
 - [[ To-Do ]]
   - [[ FrontEnd ]]
   - [[ BackEnd ]]
