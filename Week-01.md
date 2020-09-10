@@ -34,9 +34,28 @@ Sprint 01 17%
 <summary>date : 2020.09.08 TUE</summary>
 <div markdown="1">
 
+#### date : 2020.09.08   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- 진행 Sprint 진행 상황 (%)    
+Sprint 01 17%    
+- 진행 Sprint (리스트 업)    
+  - 완료 태스크    
+         - B : Initial Set    
+         - F : Initial Set    
+  - 진행 중 태스크    
+	- B :  folder/file/DB Set    
+	- F :    
+  - 오늘 진행 할 태스크   
+	- B : Schema Set / API DOCS    
+	- F : Routes / Main (Redux 적용) / App Refactor    
+- 팀원 컨디션     
+       - 나영 : ```204```  
+       - 유정 : ```300```        
+       - 승연 : ```507```     
+       - 원일 : ```200```
+ 
 
 </div>
 </details>
@@ -56,9 +75,30 @@ Sprint 01 17%
 <summary>date : 2020.09.10 THU</summary>
 <div markdown="1">
 
+#### date : 2020.09.10   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+
+- **진행 Sprint 진행 상황 (%)**    
+**Sprint 01 37%**    
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : 없음     
+      - F : 리덕스 기본 설정        
+    - **진행 중 태스크**    
+	  - B :  API DOCS, Schema
+	  - F :  Migration, App, Router, Main Refactoring
+     - **오늘 진행 할 태스크**   
+	  - B : API Route, Palette List API (all)
+	  - F : 없음   
+- **팀원 컨디션**     
+       - 나영 : ```409```    
+       - 유정 : ```400```         
+       - 승연 : ```500```   
+       - 원일 : ```404```   
+ 
+
 
 </div>
 </details>
