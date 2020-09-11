@@ -107,9 +107,28 @@ Sprint 01 17%
 <summary>date : 2020.09.11 FRI</summary>
 <div markdown="1">
 
+#### date : 2020.09.11   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- **진행 Sprint 진행 상황 (%)**    
+**Sprint 01 07%**    
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : Schema      
+      - F : Main, Palette GET API Refactoring        
+    - **진행 중 태스크**    
+	  - B :  API DOCS
+	  - F :  App Refactoring
+     - **오늘 진행 할 태스크**   
+	   - B : Restful API Framework 설치, JWT, 회원가입, 로그인 API
+	   - F : Fotter, Header, Palettelist / PalettelistEntry, RandomColor Component Refactoring   
+- **팀원 컨디션**     
+       - 나영 : ```418```    
+       - 유정 : ```509```         
+       - 승연 : ```100```   
+       - 원일 : ```404```
+ 
 
 </div>
 </details>
