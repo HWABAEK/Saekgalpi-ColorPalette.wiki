@@ -148,9 +148,30 @@ Sprint 01 17%
 <summary>date : 2020.09.13 SUN</summary>
 <div markdown="1">
 
+#### date : 2020.09.13   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- **진행 Sprint 진행 상황 (%)**      
+**Sprint 01 58%**    
+**Sprint 02 30%**   
+**Sprint 03 09%**   
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : Schema, DB setting          
+      - F : MakePalette & EditPaletteList 관련 컴포넌트 및 페이지 리팩토링, Footer 리팩토링      
+    - **진행 중 태스크**    
+	  - B :  API DOCS,    
+	  - F :  Redux learning       
+     - **오늘 진행 할 태스크**    
+	   - B : Palette List, Palette Create, Sign Up, Sign In API 구현 (보안 포함)     
+	   - F :  Header, EditPalette Page, Edit Palette Hex List 관련 컴포넌트 리팩토링    
+- **팀원 컨디션**      
+       - 나영 : ```301```     
+       - 유정 : ```304```          
+       - 승연 : ```200```   
+       - 원일 : ```404```   
+ 
 
 </div>
 </details>
