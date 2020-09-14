@@ -33,8 +33,7 @@
 - 💡 Blog : https://dreamheoji.tistory.com/
 
 # 장원일
- ㅅ ㅏ 진
 - Team members, BackEnd
-- 📧 Gmail : 
-- 🆔 Github Id : @
-- 💡 Blog : 
+- 📧 Gmail : holyhim27@gmail.com
+- 🆔 Github Id : @holyhim
+- 💡 Blog : https://velog.io/@fstone
