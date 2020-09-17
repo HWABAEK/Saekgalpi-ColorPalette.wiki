@@ -35,9 +35,30 @@
 <summary>date : 2020.09.15 TUE</summary>
 <div markdown="1">
 
+#### date : 2020.09.15   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- **진행 Sprint 진행 상황 (%)**      
+**Sprint 01 58%**    
+**Sprint 02 54%**   
+**Sprint 03 23%**   
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : Middleware, Palette validation, Jwt set,        
+      - F : All Palette, Redux Learning 
+    - **진행 중 태스크**    
+	  - B :  Sign Up, Sign In API          
+	  - F :  Header Refactoring,       
+     - **오늘 진행 할 태스크**    
+	    - B : User Validation, Search API(1)     
+	    - F :  Templete  
+- **팀원 컨디션**      
+       - 나영 : ```500```     
+       - 유정 : ```304```          
+       - 승연 : ```404```   
+       - 원일 : ```200```   
+ 
 
 </div>
 </details>
