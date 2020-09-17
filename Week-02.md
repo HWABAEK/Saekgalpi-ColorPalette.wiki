@@ -95,9 +95,25 @@
 <summary>date : 2020.09.17 THU</summary>
 <div markdown="1">
 
+#### date : 2020.09.17   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : API(1)             
+      - F : Header Refactoring  
+    - **진행 중 태스크**    
+	  - B :  Sign In, Sign Up               
+	  - F :  Main Header Refactoring,         
+     - **오늘 진행 할 태스크**    
+	    - B : API(2), UserInfo API
+	    - F :  Sub Header Refactoring 
+- **팀원 컨디션**      
+       - 나영 : ```200```     
+       - 유정 : ```300```          
+       - 승연 : ```200```   
+       - 원일 : ```200```   
 
 </div>
 </details>
