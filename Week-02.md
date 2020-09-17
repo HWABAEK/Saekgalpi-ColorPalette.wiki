@@ -67,9 +67,26 @@
 <summary>date : 2020.09.16 WED</summary>
 <div markdown="1">
 
+#### date : 2020.09.16   
 #### participants : 박나영, 이승연, 이유정, 장원일    
 #### total consumed time : 30min    
 #### significant
+- **진행 Sprint (리스트 업)**    
+   - **완료 태스크**    
+      - B : Jwt set           
+      - F : Header Refactoring  
+    - **진행 중 태스크**    
+	  - B :  Sign In API              
+	  - F :  Main Header Refactoring        
+     - **오늘 진행 할 태스크**    
+	    - B : User Validation, Search API(1), Sign In, Sign Up, Sign Out      
+	    - F :  Sub Header Refactoring, Sign In(되면)    
+- **팀원 컨디션**      
+       - 나영 : ```200```     
+       - 유정 : ```304```          
+       - 승연 : ```404```   
+       - 원일 : ```200```   
+
 
 </div>
 </details>
